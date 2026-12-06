@@ -1,0 +1,33 @@
+{
+  "name": "dialectgo-bi-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DialectGo BI Admin REST API (Express 5 + MySQL 8.4)",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "NODE_OPTIONS=--experimental-vm-modules npx jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.4.1",
+    "helmet": "^8.1.0",
+    "http-status-codes": "^2.3.0",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.26.1",
+    "pino": "^9.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14",
+    "pino-pretty": "^13.0.0",
+    "supertest": "^7.1.0"
+  }
+}
+
