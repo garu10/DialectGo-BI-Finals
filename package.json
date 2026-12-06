@@ -1,0 +1,25 @@
+{
+  "name": "dialectgo-bi-finals",
+  "private": true,
+  "type": "module",
+  "description": "Elective 4 Business Intelligence Final Project: DialectGo Web UI (macOS) -> MySQL -> Power BI (Windows)",
+  "scripts": {
+    "install:all": "npm --prefix api install && npm --prefix web install",
+    "dev:api": "npm --prefix api run dev",
+    "dev:web": "npm --prefix web run dev -- --host",
+    "dev": "bash -c 'trap \"kill 0\" EXIT; npm --prefix api run dev & npm --prefix web run dev -- --host & wait'",
+    "build:web": "npm --prefix web run build",
+    "lint:web": "npm --prefix web run lint",
+    "test:api": "npm --prefix api test",
+    "db:migrate": "node database/migrate.mjs",
+    "db:migrate:status": "node database/migrate.mjs --status",
+    "db:seed": "node database/seed.mjs",
+    "db:seed:demo": "node database/seed.mjs --demo",
+    "db:fresh": "node database/migrate.mjs --fresh && node database/seed.mjs",
+    "db:export": "node scripts/export-supabase-subset.mjs --out database/04_capstone_seed.sql"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
+

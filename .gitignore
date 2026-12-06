@@ -1,0 +1,32 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+dist-ssr/
+
+# Environment & secrets (never commit real .env or credentials)
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+
+# Generated seed data & local DB backups (contain PII)
+database/04_capstone_seed.sql
+database/*backup*.sql
+*.local
+
+# Archived Capstone snapshot (kept locally as reference; contains secrets & node_modules)
+archive/
+
+# Local Capstone AI scratch plans (keep .agent/skills/ only)
+.agent/*
+!.agent/skills/
+
+# Power BI temporary/lock files
+powerbi/*.pbix.bak
+~$*.pbix
+
