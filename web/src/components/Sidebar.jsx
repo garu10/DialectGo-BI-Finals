@@ -1,12 +1,12 @@
 import { useState, useEffect } from 'react';
-import { BookOpen, Sparkles, FileText, BarChart3 } from 'lucide-react';
+import { BookOpen, Library, FileText, BarChart3 } from 'lucide-react';
 import { authService } from '../services/authService';
 
 const MENU = [
-  { name: 'Dictionary', icon: <BookOpen size={20} /> },
-  { name: 'Dialect Corpus', icon: <Sparkles size={20} /> },
-  { name: 'Wiki Moderation', icon: <FileText size={20} /> },
-  { name: 'Power BI', icon: <BarChart3 size={20} /> },
+  { name: 'Dictionary', icon: <BookOpen size={18} strokeWidth={1.5} /> },
+  { name: 'Dialect Corpus', icon: <Library size={18} strokeWidth={1.5} /> },
+  { name: 'Wiki Moderation', icon: <FileText size={18} strokeWidth={1.5} /> },
+  { name: 'Power BI', icon: <BarChart3 size={18} strokeWidth={1.5} /> },
 ];
 
 const Sidebar = ({ isOpen, activeTab, onTabChange }) => {
@@ -58,12 +58,12 @@ const Sidebar = ({ isOpen, activeTab, onTabChange }) => {
         <div className="brand-icon">DG</div>
         <div>
           <div className="brand-text">DialectGo</div>
-          <div className="brand-sub">BI Admin Panel</div>
+          <div className="brand-sub">Language data workspace</div>
         </div>
       </div>
 
       <nav className="sidebar-nav" aria-label="Main navigation">
-        <div className="nav-section-label">Data Entry & BI</div>
+        <div className="nav-section-label">Workspaces</div>
         {MENU.map((item) => (
           <button
             key={item.name}
@@ -90,7 +90,7 @@ const Sidebar = ({ isOpen, activeTab, onTabChange }) => {
               <div className="admin-name">{admin.name}</div>
               <div className="admin-role">
                 <span className="dot" />
-                System Administrator
+                Administrator
               </div>
             </div>
           </>

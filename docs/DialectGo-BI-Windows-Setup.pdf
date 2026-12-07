@@ -1,0 +1,107 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2991 >>
+stream
+BT /F2 10 Tf .42 .30 .13 rg 1 0 0 1 48 792 Tm (DIALECTGO BI  /  WINDOWS SETUP) Tj ET
+BT /F2 24 Tf .14 .17 .15 rg 1 0 0 1 48 756 Tm (MySQL and Power BI walkthrough) Tj ET
+BT /F2 14 Tf .14 .17 .15 rg 1 0 0 1 48 716 Tm (01  Create the database) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 693 Tm (Open your local MySQL connection in Workbench. Go to File > Open SQL Script and open) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 679 Tm (database/01_schema.sql. With no text selected, click the lightning bolt to run the script.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 665 Tm (It creates dialectgo_bi and all six tables.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 646 Tm (Open and run database/03_reference_seed.sql to add English, Tagalog, Cebuano, and the) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 632 Tm (starter admin. Refresh Schemas and expand dialectgo_bi > Tables. If you used these two SQL) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 618 Tm (scripts, skip the terminal migration and seed commands.) Tj ET
+BT /F2 14 Tf .14 .17 .15 rg 1 0 0 1 48 586 Tm (02  Configure the ODBC connection) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 563 Tm (Install the Windows x64 MySQL Connector/ODBC from dev.mysql.com/downloads/connector/odbc/.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 549 Tm (Open ODBC Data Sources \(64-bit\). If you opened the 32-bit version, press Windows + R and) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 535 Tm (run C:\\Windows\\System32\\odbcad32.exe.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 516 Tm (Go to System DSN > Add and select the MySQL Unicode driver. Set the DSN name to) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 502 Tm (DialectGo_BI, server to 127.0.0.1 if MySQL is on the same PC, port to 3306, and database) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 488 Tm (to dialectgo_bi. Use your MySQL credentials. For a shared setup, use a read-only account.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 474 Tm (Click Test, then OK to save.) Tj ET
+BT /F2 14 Tf .14 .17 .15 rg 1 0 0 1 48 442 Tm (03  Import the tables in Power BI Desktop) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 419 Tm (Go to Home > Get data > More > ODBC. Choose DialectGo_BI and enter the MySQL credentials) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 405 Tm (if prompted. In Navigator, select languages, profiles, dictionary_entries,) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 391 Tm (dictionary_translations, dialect_corpus, and dialect_submissions.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 372 Tm (Select Transform Data. Remove password_hash, email, and other unnecessary personal fields) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 358 Tm (from profiles. Click Close & Apply. Save the report as DialectGo_BI.pbix. With only) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 344 Tm (starter data, you will see three languages and one admin.) Tj ET
+BT /F1 9 Tf .14 .17 .15 rg 1 0 0 1 48 32 Tm (DialectGo BI                                      1 / 2) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3864 >>
+stream
+BT /F2 10 Tf .42 .30 .13 rg 1 0 0 1 48 792 Tm (DIALECTGO BI  /  WINDOWS SETUP) Tj ET
+BT /F2 24 Tf .14 .17 .15 rg 1 0 0 1 48 756 Tm (Run, refresh, and publish) Tj ET
+BT /F2 14 Tf .14 .17 .15 rg 1 0 0 1 48 716 Tm (04  Start DialectGo and sign in) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 693 Tm (From PowerShell in the project folder, install the dependencies:) Tj ET
+BT /F3 10 Tf .14 .17 .15 rg 1 0 0 1 48 674 Tm (> npm.cmd --prefix api ci) Tj ET
+BT /F3 10 Tf .14 .17 .15 rg 1 0 0 1 48 655 Tm (> npm.cmd --prefix web ci) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 636 Tm (If api/.env is missing, copy api/.env.example to api/.env. Set DB_HOST, DB_PORT, DB_USER) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 622 Tm (and DB_PASSWORD to match MySQL. Set DB_NAME=dialectgo_bi and use a random JWT_SECRET of at) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 608 Tm (least 32 characters. The app account needs permission to write records.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 589 Tm (Start the API and frontend in separate PowerShell windows and leave them open:) Tj ET
+BT /F3 10 Tf .14 .17 .15 rg 1 0 0 1 48 570 Tm (> npm.cmd run dev:api) Tj ET
+BT /F3 10 Tf .14 .17 .15 rg 1 0 0 1 48 551 Tm (> npm.cmd --prefix web run dev -- --host 127.0.0.1) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 532 Tm (Open http://127.0.0.1:5001/api/health and check for "db":"up". Open http://127.0.0.1:5173/) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 518 Tm (and sign in. For a fresh local reference seed, the documented starter account is) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 504 Tm (admin@dialectgo.com with password Admin@123.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 485 Tm (If the page fails to load, use the URL printed in the frontend terminal. If sign-in cannot) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 471 Tm (reach the server, check the API terminal and health URL.) Tj ET
+BT /F2 14 Tf .14 .17 .15 rg 1 0 0 1 48 439 Tm (05  Add data and build the report) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 416 Tm (Add records through DialectGo or import your Capstone dataset into MySQL. In Power BI) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 402 Tm (Desktop, select Home > Refresh. You can reuse the existing ODBC connection.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 383 Tm (Start by relating languages[id] to the language_id columns in the dictionary, corpus, and) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 369 Tm (Wiki tables. See docs/08-powerbi-tables-and-etl.md and docs/09-powerbi-data-model-and-) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 355 Tm (dax.md for the full model and measures.) Tj ET
+BT /F2 14 Tf .14 .17 .15 rg 1 0 0 1 48 323 Tm (06  Embed the published report) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 300 Tm (Publish your report from Power BI Desktop to Power BI Service. Copy the full URL from the) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 286 Tm (iframe's src attribute, including pageName if present. A Power BI URL that starts with) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 272 Tm (https://app.powerbi.com/view?r= is a public embed. Use a secure Power BI embed link for) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 258 Tm (restricted reports.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 239 Tm (Create or edit web/.env and set VITE_POWERBI_EMBED_URL to that full URL. Restart the) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 225 Tm (frontend, then sign in and select Power BI in the sidebar.) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 206 Tm (To demo the pipeline, add a record in DialectGo, verify it in Workbench, and refresh Power) Tj ET
+BT /F1 10 Tf .14 .17 .15 rg 1 0 0 1 48 192 Tm (BI Desktop. Update the published report separately to see the change in the embedded tab.) Tj ET
+BT /F1 9 Tf .14 .17 .15 rg 1 0 0 1 48 32 Tm (DialectGo BI                                      2 / 2) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000334 00000 n 
+0000000480 00000 n 
+0000003523 00000 n 
+0000003669 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+7585
+%%EOF

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { LogIn, AlertCircle, Loader } from 'lucide-react';
+import { AlertCircle, BookOpen, Loader } from 'lucide-react';
 import { authService } from '../services/authService';
 
 const Login = ({ onLoginSuccess }) => {
@@ -51,77 +51,77 @@ const Login = ({ onLoginSuccess }) => {
   }
 
   return (
-    <div className="login-container">
-      <div className="login-card">
-        <div className="login-logo">DG</div>
-        <h1 className="login-title">DialectGo BI Admin</h1>
-        <p className="login-subtitle">Sign in to manage DialectGo data in MySQL</p>
-
-        {error && (
-          <div className="info-box danger" role="alert" style={{ marginBottom: 16 }}>
-            <AlertCircle size={15} style={{ flexShrink: 0 }} />
-            {error}
+    <main className="login-container">
+      <div className="login-frame">
+        <aside className="login-index" aria-label="DialectGo workspaces">
+          <BookOpen size={24} strokeWidth={1.5} aria-hidden="true" />
+          <div>
+            <p className="login-wordmark">DialectGo</p>
+            <p className="login-index-caption">Language data workspace</p>
           </div>
-        )}
+          <ul>
+            <li>Dictionary &amp; translation pairs</li>
+            <li>Dialect corpus</li>
+            <li>Wiki moderation</li>
+          </ul>
+        </aside>
+        <form className="login-card" onSubmit={(event) => {
+          event.preventDefault();
+          handleLogin();
+        }} noValidate>
+          <h1 className="login-title">Admin sign-in</h1>
+          <p className="login-subtitle">Use your DialectGo administrator account</p>
 
-        <div className="form-group">
-          <label className="form-label" htmlFor="admin-email">Email Address</label>
-          <input
-            id="admin-email"
-            type="email"
-            autoComplete="username"
-            className="input"
-            placeholder="admin@dialectgo.com"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            onKeyDown={(e) => e.key === 'Enter' && handleLogin()}
-          />
-        </div>
-
-        <div className="form-group">
-          <label className="form-label" htmlFor="admin-password">Password</label>
-          <input
-            id="admin-password"
-            type="password"
-            autoComplete="current-password"
-            className="input"
-            placeholder="••••••••"
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            onKeyDown={(e) => e.key === 'Enter' && handleLogin()}
-          />
-        </div>
-
-        <button
-          id="admin-login-btn"
-          className="btn btn-primary"
-          onClick={handleLogin}
-          disabled={isLoading}
-          style={{
-            width: '100%',
-            justifyContent: 'center',
-            padding: '12px',
-            marginTop: 8,
-            fontSize: '0.9rem',
-            opacity: isLoading ? 0.75 : 1,
-          }}
-        >
-          {isLoading ? (
-            <>
-              <Loader size={16} className="animate-spin" /> Signing in…
-            </>
-          ) : (
-            <>
-              <LogIn size={16} /> Sign In
-            </>
+          {error && (
+            <div className="info-box danger" role="alert" style={{ marginBottom: 16 }}>
+              <AlertCircle size={15} style={{ flexShrink: 0 }} />
+              {error}
+            </div>
           )}
-        </button>
 
-        <p style={{ textAlign: 'center', marginTop: 20, fontSize: '0.76rem', color: 'var(--text-muted)' }}>
-          DialectGo BI — Administrator access only
-        </p>
+          <div className="form-group">
+            <label className="form-label" htmlFor="admin-email">Email address</label>
+            <input
+              id="admin-email"
+              type="email"
+              autoComplete="username"
+              className="input"
+              placeholder="admin@dialectgo.com"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+            />
+          </div>
+
+          <div className="form-group">
+            <label className="form-label" htmlFor="admin-password">Password</label>
+            <input
+              id="admin-password"
+              type="password"
+              autoComplete="current-password"
+              className="input"
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+            />
+          </div>
+
+          <button
+            id="admin-login-btn"
+            className="btn btn-primary login-submit"
+            type="submit"
+            disabled={isLoading}
+          >
+            {isLoading ? (
+              <>
+                <Loader size={16} className="animate-spin" /> Signing in…
+              </>
+            ) : (
+              'Sign in'
+            )}
+          </button>
+
+        </form>
       </div>
-    </div>
+    </main>
   );
 };
 
