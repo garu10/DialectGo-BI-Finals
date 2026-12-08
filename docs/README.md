@@ -20,7 +20,7 @@ Documentation suite for the **Elective 4 – Business Intelligence Final Project
 | [09 — Power BI Data Model & DAX](./09-powerbi-data-model-and-dax.md) | Star schema (`DimDate`, 3 dims, 4 facts), active/inactive relationships, sorting, 6 calculated columns, What-If parameter, 35 DAX measures | Power BI dev |
 | [10 — Power BI Visual Design Plan](./10-visual-design-plan.md) | DialectGo theme JSON, 1280×720 template, 16 visuals (12 core + 4 extra) across 4 pages, 2 drill-throughs, custom tooltip, interactive features | Power BI dev |
 | [11 — Roadmap & Demo Script](./11-demo-and-implementation-roadmap.md) | Dec 7–11 build schedule, Dec 12 morning pre-flight checklist, 5-minute live presentation script | Whole team |
-| [12 — Power BI Remote MySQL ODBC Setup Guide](./12-powerbi-remote-odbc-guide.md) | End-to-end guide for connecting Power BI Desktop to a remote MySQL host via 64-bit ODBC, selective column imports, offline caching, and collaboration workflow | Power BI dev |
+| [12 — Local Database & Power BI Setup Guide](./12-database-and-powerbi-setup.md) | End-to-end CLI setup for exporting/importing `.sql` snapshots, auto-migrating/seeding MySQL, and configuring Power BI ODBC & selective column imports | Whole team |
 
 ---
 
